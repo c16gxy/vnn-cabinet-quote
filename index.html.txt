@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cabinet Quote Tool</title>
+</head>
+<body>
+  <h1>Cabinet Quote Tool</h1>
+  
+  <label>Price per Cabinet: $</label>
+  <input type="number" id="price" value="200"><br><br>
+  
+  <label>Quantity: </label>
+  <input type="number" id="quantity" value="1"><br><br>
+  
+  <button onclick="calculateQuote()">Get Quote</button>
+  
+  <h2>Total: $<span id="total">0</span></h2>
+  
+  <script>
+    function calculateQuote() {
+      let price = document.getElementById('price').value;
+      let quantity = document.getElementById('quantity').value;
+      let total = price * quantity;
+      document.getElementById('total').innerText = total;
+    }
+  </script>
+</body>
+</html>
